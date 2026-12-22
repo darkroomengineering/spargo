@@ -16,7 +16,8 @@
     "check": "biome check && tsc --noEmit",
     "lint": "biome lint --max-diagnostics=200",
     "lint:fix": "biome lint --write --unsafe --max-diagnostics=200",
-    "format": "biome format --write .",
+    "format": "bun fmt --no-script",
+    "format:check": "bun fmt --no-script --check",
     "typecheck": "tsc --noEmit",
     "analyze": "ANALYZE=true next build"
   },

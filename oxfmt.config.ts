@@ -1,0 +1,61 @@
+import { defineConfig } from 'oxfmt'
+
+export default defineConfig({
+  printWidth: 80,
+  tabWidth: 2,
+  useTabs: false,
+  semi: false,
+  singleQuote: true,
+  trailingComma: 'es5',
+  endOfLine: 'lf',
+  embeddedLanguageFormatting: 'off',
+  sortImports: {
+    groups: [
+      'protocol',
+      ['builtin', 'external'],
+      ['internal', 'subpath'],
+      'parent',
+      ['sibling', 'index'],
+      'unknown',
+    ],
+    customGroups: [
+      {
+        groupName: 'protocol',
+        elementNamePattern: ['node:*', 'node:*/**', 'bun:*'],
+      },
+    ],
+    internalPattern: ['@/', '~/', '#', '$', '%'],
+    newlinesBetween: false,
+    partitionByNewline: true,
+  },
+  sortTailwindcss: {
+    stylesheet: './lib/styles/globals.css',
+    functions: ['cn', 'clsx'],
+  },
+  sortPackageJson: false,
+  overrides: [
+    { files: ['**/*.css'], options: { singleQuote: false } },
+    { files: ['app/layout.tsx'], options: { sortImports: false } },
+  ],
+  ignorePatterns: [
+    '.next',
+    'dist',
+    'public',
+    '/.github',
+    '/.vercel',
+    '/bun.lock',
+    '*.md',
+    '*.mdx',
+    '*.markdown',
+    '*.yml',
+    '*.yaml',
+    '*.toml',
+    '*.html',
+    '*.vue',
+    '*.svelte',
+    '*.astro',
+    '*.scss',
+    '*.less',
+    '*.hbs',
+  ],
+})
