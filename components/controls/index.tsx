@@ -79,14 +79,14 @@ export function Controls() {
       aria-label="Dithering controls"
     >
       <header className="flex items-baseline justify-between">
-        <h1 className="font-bold font-display text-[var(--color-red)] text-lg uppercase tracking-[0.25em]">
+        <h1 className="font-display text-lg font-bold tracking-[0.25em] text-[var(--color-red)] uppercase">
           spargo
         </h1>
         <span className="text-[10px] text-white/40">GPU dithering</span>
       </header>
 
       <label
-        className="flex cursor-pointer flex-col items-center justify-center gap-1 rounded-lg border border-[var(--color-border)] border-dashed px-3 py-5 text-center transition-colors hover:border-white/40"
+        className="flex cursor-pointer flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-[var(--color-border)] px-3 py-5 text-center transition-colors hover:border-white/40"
         onDrop={onDrop}
         onDragOver={(event) => event.preventDefault()}
       >
@@ -143,7 +143,7 @@ export function Controls() {
         </ColorField>
 
         <div className="flex flex-col gap-1.5">
-          <span className="text-[10px] text-white/55 uppercase tracking-wider">
+          <span className="text-[10px] tracking-wider text-white/55 uppercase">
             mode
           </span>
           <Select.Root
@@ -222,7 +222,7 @@ export function Controls() {
         href="https://darkroom.engineering"
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center justify-center gap-2 border-[var(--color-border)] border-t pt-3 text-[10px] text-white/35 uppercase tracking-wider transition-colors hover:text-white/70"
+        className="flex items-center justify-center gap-2 border-t border-[var(--color-border)] pt-3 text-[10px] tracking-wider text-white/35 uppercase transition-colors hover:text-white/70"
       >
         built by
         <DarkroomLogo aria-label="Darkroom" className="h-3.5 w-auto" />

@@ -30,9 +30,9 @@ Real-time GPU image dithering. Single-screen client-side WebGL tool.
 | `bun dev` | Dev server (Turbopack) |
 | `bun run build` | Production build |
 | `bun start` | Serve the production build |
-| `bun run check` | `biome check` + `tsc --noEmit` |
-| `bun run lint` / `lint:fix` | Biome lint |
-| `bun run format` | Biome format |
+| `bun run check` | `bun lint` + `bun fmt --check` + `tsc --noEmit` |
+| `bun run lint` / `lint:fix` | `bun lint` |
+| `bun run format` | `bun fmt` |
 
 ## Stack
 
@@ -42,7 +42,7 @@ Real-time GPU image dithering. Single-screen client-side WebGL tool.
 - **UI:** [Base UI](https://base-ui.com) + [react-colorful](https://github.com/omgovich/react-colorful)
 - **WebGL:** [three.js](https://threejs.org/), [@react-three/fiber](https://docs.pmnd.rs/react-three-fiber), [@react-three/drei](https://github.com/pmndrs/drei), [postprocessing](https://github.com/pmndrs/postprocessing)
 - **State:** [Zustand](https://github.com/pmndrs/zustand) + [Zod](https://zod.dev) (config validation)
-- **Tooling:** [Bun](https://bun.sh) (pm + runtime), [Biome](https://biomejs.dev) (lint/format), [Lefthook](https://github.com/evilmartians/lefthook) (pre-commit)
+- **Tooling:** [Bun](https://bun.sh) (pm + runtime), `bun lint` and `bun fmt`, [Lefthook](https://github.com/evilmartians/lefthook) (pre-commit)
 - **Hosting:** [Vercel](https://vercel.com/) — `spargo.darkroom.engineering`
 
 ## Architecture
