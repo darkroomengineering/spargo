@@ -15,7 +15,7 @@ Real-time GPU image dithering in the browser, via WebGL.
 
 ## Stack
 
-Next.js 16 (App Router) · React 19 · TypeScript · Tailwind v4 · [Base UI](https://base-ui.com) · React Three Fiber + [`postprocessing`](https://github.com/pmndrs/postprocessing) · Zustand + Zod · Bun · Biome.
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind v4 · [Base UI](https://base-ui.com) · React Three Fiber + [`postprocessing`](https://github.com/pmndrs/postprocessing) · Zustand + Zod · Bun (`bun lint`, `bun fmt`).
 
 ## Develop
 
@@ -23,7 +23,7 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind v4 · [Base UI](ht
 bun install
 bun dev          # http://localhost:3000
 bun run build    # production build
-bun run check    # biome + tsc
+bun run check    # lint + format check + tsc
 ```
 
 ---
