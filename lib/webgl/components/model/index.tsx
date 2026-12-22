@@ -41,6 +41,8 @@ export function Model({ src }: { src: string }) {
     }
     resetCamera()
     return resetCamera
+    // `model` is listed so that the camera resets when a new model loads.
+    // oxlint-disable-next-line extra/use-exhaustive-dependencies
   }, [model, controls, camera])
 
   return (
