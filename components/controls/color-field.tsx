@@ -15,7 +15,7 @@ export function ColorField({
 
   return (
     <div className="flex flex-col gap-1.5">
-      <span className="text-[10px] text-white/55 uppercase tracking-wider">
+      <span className="text-[10px] tracking-wider text-white/55 uppercase">
         color
       </span>
       <Popover.Root>
