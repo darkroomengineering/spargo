@@ -39,7 +39,6 @@
     "zustand": "^5.0.14"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.1",
     "@next/bundle-analyzer": "16.2.9",
     "@svgr/webpack": "^8.1.0",
     "@tailwindcss/postcss": "^4.3.0",
@@ -49,11 +48,13 @@
     "@types/three": "^0.184.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "lefthook": "^2.1.9",
+    "oxfmt": "^0.77.0",
+    "oxlint": "^1.92.0",
+    "oxlint-tsgolint": "^7.0.2006",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3"
   },
   "trustedDependencies": [
-    "@biomejs/biome",
     "@tailwindcss/oxide",
     "esbuild",
     "lefthook",
